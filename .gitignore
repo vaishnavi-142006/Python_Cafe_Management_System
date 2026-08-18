@@ -1,0 +1,17 @@
+
+### `.gitignore`
+
+Create a separate file named **`.gitignore`** and copy this:
+
+```gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.vscode/
+venv/
+env/
+.venv/
+.env
+.DS_Store
+Thumbs.db
